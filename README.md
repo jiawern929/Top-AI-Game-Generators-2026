@@ -9,6 +9,7 @@ Welcome to the ultimate guide for the **best AI game development tools 2026**. T
 | Platform | Key Feature | Level | Monetization |
 | :--- | :--- | :--- | :--- |
 | **The9bit** | **Best AI game generator** & AIGD Engine | No-Code | High ($9BIT Token) |
+| [Seele AI](https://www.seeles.ai/) | Build and refine playable games in chat | No-Code | Paid games on Seele Play |
 | Unity AI | Scripting assistance | Advanced | Ad-based |
 | Unreal Engine | Procedural generation | Professional | Standard |
 
